@@ -32,9 +32,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Use the 2.2081 mod.json
-        run: cp mod-2081.json mod.json
-
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
         with:
